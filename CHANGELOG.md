@@ -7,6 +7,12 @@
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-30
+
+### Changed
+
+- **sdist 改用 POSIX pax tar 格式**：`[build-system]` 由 `uv_build>=0.11.8,<0.13` 升到 `uv_build>=0.14.0,<0.15`（uv 0.13+ 的 tar-codec 写 pax tar 头，PyPI 已弃用 GNU tar 头）。
+
 ## [0.8.0] - 2026-10-17
 
 ### Changed
@@ -361,6 +367,7 @@
 - 容灾：状态全部落 sqlite（stdlib `sqlite3`），启动时重放并清理过期的待确认请求。
 - 渲染整体失败时回退纯文本（字段一致），不会表现成「命令没反应」。
 
+[0.8.1]: https://github.com/xinvxueyuan/nonebot-plugin-waifu/compare/v0.8.0...v0.8.1
 [Unreleased]: https://github.com/xinvxueyuan/nonebot-plugin-waifu/compare/v0.4.0...HEAD
 [0.4.0]: https://github.com/xinvxueyuan/nonebot-plugin-waifu/compare/v0.3.1...v0.4.0
 [0.3.1]: https://github.com/xinvxueyuan/nonebot-plugin-waifu/compare/v0.3.0...v0.3.1
